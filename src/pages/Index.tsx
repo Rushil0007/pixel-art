@@ -1,13 +1,23 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import QuizCard from "@/components/quiz/QuizCard";
+import { Helmet } from "react-helmet-async";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <>
+      <Helmet>
+        <title>Test Your Knowledge - Interactive Quiz</title>
+        <meta 
+          name="description" 
+          content="Challenge yourself with our fun interactive quiz. Answer all questions to see your results and test your knowledge!" 
+        />
+      </Helmet>
+      
+      <main className="quiz-background flex items-center justify-center min-h-screen p-4 md:p-8">
+        <div className="w-full">
+          <QuizCard />
+        </div>
+      </main>
+    </>
   );
 };
 
